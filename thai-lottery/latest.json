@@ -183,8 +183,13 @@
       "990929",
       "999817"
     ],
-    "front_3_digits": null,
-    "back_3_digits": null,
+    "front_3_digits": [
+      "866",
+      "276"
+    ],
+    "back_3_digits": [
+      "792"
+    ],
     "last_2_digits": null
   }
 }
