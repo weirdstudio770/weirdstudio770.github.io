@@ -11,7 +11,13 @@
     "results": {
       "first_prize": null,
       "near_first_prize": null,
-      "second_prize": null,
+      "second_prize": [
+        "355871",
+        "436959",
+        "556249",
+        "765440",
+        "801780"
+      ],
       "third_prize": null,
       "fourth_prize": null,
       "fifth_prize": null,
