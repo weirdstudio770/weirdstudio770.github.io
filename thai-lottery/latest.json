@@ -6,10 +6,12 @@
     "th": "17 ธันวาคม 2569"
   },
   "source_url": "https://www.lottery.co.th/lotto/17-12-69",
-  "is_in_progress": true,
   "results": {
-    "first_prize": null,
-    "near_first_prize": null,
+    "first_prize": "605203",
+    "near_first_prize": [
+      "605202",
+      "605204"
+    ],
     "second_prize": [
       "355871",
       "436959",
