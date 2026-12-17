@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "data_version": 20261202999,
-  "latest_draw_date": "2026-12-01",
-  "next_draw_date": "2026-12-17",
+  "data_version": 20261217000,
+  "latest_draw_date": "2026-12-17",
+  "is_in_progress": true,
+  "next_draw_date": "2026-12-30",
   "next_draw_date_is_estimated": false,
   "upcoming_draws": [
-    "2026-12-17",
     "2026-12-30"
   ],
-  "total_draws": 262,
+  "total_draws": 263,
   "years_available": [
     2026,
     2025,
@@ -24,9 +24,9 @@
     2015
   ],
   "announcement": {
-    "en": "Notice: The Thai Government Lottery draw originally scheduled for December 16, 2026, has been postponed to Thursday, December 17, 2026 (at 2:30 PM) due to the Royal Cremation Ceremony.",
-    "mm": "အသိပေးကြေညာချက် - ထိုင်းဘုရင့်မယ်တော်ကြီး၏ တော်ဝင်မီးသင်္ဂြိုဟ်ခြင်း အခမ်းအနားကြောင့် ဒီဇင်ဘာ ၁၆ ရက်နေ့တွင် ဖွင့်လှစ်မည့် ထိုင်းအစိုးရထီကို ဒီဇင်ဘာ ၁၇ ရက် (ကြာသပတေးနေ့) နေ့လယ် ၂:၃၀ နာရီသို့ ရွှေ့ဆိုင်းလိုက်ပါသည်။",
-    "th": "ประกาศเลื่อนวันออกรางวัล: สำนักงานสลากกินแบ่งรัฐบาล เลื่อนการออกรางวัลจากวันที่ 16 ธันวาคม 2569 เป็นวันพฤหัสบดีที่ 17 ธันวาคม 2569 เวลา 14.30 น. เนื่องจากตรงกับงานพระราชพิธีถวายพระเพลิงพระบรมศพ"
+    "en": "",
+    "mm": "",
+    "th": ""
   },
-  "generated_at": "2026-12-01"
+  "generated_at": "2026-12-17"
 }

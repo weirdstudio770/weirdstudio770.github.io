@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-17",
+    "date_label": {
+      "en": "17 December 2026",
+      "mm": "17 ဒီဇင်ဘာ 2026",
+      "th": "17 ธันวาคม 2569"
+    },
+    "first_prize": null,
+    "last_2_digits": null,
+    "is_in_progress": true
+  },
+  {
     "date": "2026-12-01",
     "date_label": {
       "en": "1 December 2026",
